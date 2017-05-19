@@ -1,0 +1,2 @@
+=This is page 2=
+Link [[Home|back home]]
