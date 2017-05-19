@@ -1,0 +1,4 @@
+=Test=
+Link to [[Page2]]
+
+Welcome to the test wiki!
